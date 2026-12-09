@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-activity-ds",
-  "version": "2.0.37",
+  "version": "2.0.38",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -20,7 +20,7 @@
     "wexample/symfony-activity": ">=5.0.0",
     "wexample/symfony-design-system": ">=56.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=31.1.0"
+    "wexample/symfony-loader": ">=31.2.0"
   },
   "repositories": [
     {
