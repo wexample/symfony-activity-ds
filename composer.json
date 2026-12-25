@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-activity-ds",
-  "version": "2.0.53",
+  "version": "3.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -17,10 +17,10 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-activity": ">=6.0.0",
-    "wexample/symfony-design-system": ">=63.0.0",
-    "wexample/symfony-helpers": ">=20.1.0",
-    "wexample/symfony-loader": ">=39.0.0"
+    "wexample/symfony-activity": ">=7.0.0",
+    "wexample/symfony-design-system": ">=64.0.0",
+    "wexample/symfony-helpers": ">=21.0.0",
+    "wexample/symfony-loader": ">=40.0.0"
   },
   "repositories": [
     {

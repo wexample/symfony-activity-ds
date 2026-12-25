@@ -1,6 +1,6 @@
 # symfony-activity-ds
 
-Version: 2.0.53
+Version: 3.0.0
 
 Design-system screens for symfony-activity: the history of a subject, as a recent timeline and a paged table
 
